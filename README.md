@@ -1,21 +1,6 @@
-Got it 🙂 You want **full, polished documentation** for your **pip library** that analyzes file extensions and sizes — something professional enough to put on **GitHub** and **PyPI**.
 
-I’ll create a **well-structured README.md** with:
 
-* Project introduction
-* Installation instructions
-* Usage examples
-* API reference
-* Contribution guidelines
-* License info
 
-This will make your library **look clean, professional, and easy to use**.
-
----
-
-# **📄 README.md (Documentation)**
-
-````markdown
 # 📊 LangAnalyzer
 
 **LangAnalyzer** is a simple Python library that scans any project folder, calculates **file sizes by extension**, and gives you a **percentage breakdown** — similar to GitHub's language stats.
