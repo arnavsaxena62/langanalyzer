@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langanalyzer"
-version = "1.0.1"
+version = "1.0.2"
 description = "Analyze file sizes and language statistics in a directory."
 authors = [
     { name="Arnav Saxena", email="ArnavSaxena62@gmail.com" }
@@ -19,4 +19,4 @@ dependencies = []
 dev = ["twine>=6.2.0"]
 
 [project.urls]
-Homepage = "https://github.com/ArnavSaxena62/codestats"
+Homepage = "https://github.com/arnavsaxena62/langanalyzer"
