@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langanalyzer"
-version = "1.0.0"
+version = "1.0.1"
 description = "Analyze file sizes and language statistics in a directory."
 authors = [
     { name="Arnav Saxena", email="ArnavSaxena62@gmail.com" }
