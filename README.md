@@ -1,6 +1,3 @@
-
-
-
 # 📊 LangAnalyzer
 
 **LangAnalyzer** is a simple Python library that scans any project folder, calculates **file sizes by extension**, and gives you a **percentage breakdown** — similar to GitHub's language stats.
@@ -22,13 +19,13 @@
 
 
 ```bash
-pip install LangAnalyzer
-````
+pip install langanalyzer
+```
 
 Or install from source:
 
 ```bash
-git clone https://github.com/<your-username>/LangAnalyzer.git
+git clone https://github.com/ArnavSaxena62/LangAnalyzer.git
 cd LangAnalyzer
 pip install .
 ```
@@ -40,10 +37,10 @@ pip install .
 ### **Basic Example**
 
 ```python
-from LangAnalyzer import analyze_directory
+from langanalyzer import analyze_directory
 import pprint
 
-result = analyze_directory("E:/js")
+result = analyze_directory("/path/to/project")
 
 pprint.pprint(result)
 ```
@@ -74,7 +71,7 @@ pprint.pprint(result)
 
 ```python
 result = analyze_directory(
-    path="E:/projects",
+    path="/path/to/projects",
     ignorelist={".git", "node_modules", "__pycache__"}
 )
 pprint.pprint(result)
@@ -91,7 +88,7 @@ Scans a directory recursively and returns file size stats.
 | Parameter    | Type  | Default                   | Description                |
 | ------------ | ----- | ------------------------- | -------------------------- |
 | `path`       | `str` | **Required**              | The root directory to scan |
-| `ignorelist` | `set` | `{".git", "__pycache__"}` | Folders to skip            |
+| `ignorelist` | `set` | `{".git", "__pycache__", "node_modules"}` | Folders to skip |
 
 **Returns** → `dict`
 
@@ -109,14 +106,12 @@ Scans a directory recursively and returns file size stats.
 
 ```
 LangAnalyzer/
-├── LangAnalyzer/
+├── langanalyzer/
 │   ├── __init__.py
-│   ├── core.py
-│
+│   └── core.py
 ├── README.md
 ├── LICENSE
-├── pyproject.toml
-└── setup.cfg
+└── pyproject.toml
 ```
 
 ---
@@ -131,7 +126,7 @@ Contributions are welcome!
 4. **Push** and open a **Pull Request**
 
 ```bash
-git clone https://github.com/<your-username>/LangAnalyzer.git
+git clone https://github.com/ArnavSaxena62/LangAnalyzer.git
 cd LangAnalyzer
 git checkout -b feature/new-feature
 ```

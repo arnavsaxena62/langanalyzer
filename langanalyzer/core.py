@@ -43,9 +43,14 @@ def analyze_directory(path, ignorelist=None):
 
     total_size = sum(extension_sizes.values())
 
-    extension_percentages = {
-        ext: round((size / total_size) * 100, 2) for ext, size in extension_sizes.items()
-    }
+    extension_percentages = (
+        {
+            ext: round((size / total_size) * 100, 2)
+            for ext, size in extension_sizes.items()
+        }
+        if total_size
+        else {}
+    )
 
     return {
         "sizes": extension_sizes,
